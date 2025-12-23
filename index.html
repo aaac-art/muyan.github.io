@@ -1,0 +1,132 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Love 💜</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #6a0dad, #b57edc);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .heart {
+      position: absolute;
+      animation: float 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(1); }
+      100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 30px;
+      border-radius: 18px;
+      text-align: center;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.3);
+      z-index: 2;
+    }
+
+    input {
+      padding: 10px;
+      width: 80%;
+      border-radius: 8px;
+      border: none;
+      margin-top: 10px;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 20px;
+      background: white;
+      color: #6a0dad;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .letter {
+      display: none;
+      animation: fadeIn 1.5s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<script>
+  for (let i = 0; i < 35; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "🤍";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (16 + Math.random() * 24) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(heart);
+  }
+</script>
+
+<div class="box" id="login">
+  <h2>💜 A Surprise Message 💜</h2>
+  <p>Enter our love code to unlock 🥺</p>
+  <input type="password" id="password" placeholder="Password">
+  <br>
+  <button onclick="checkPassword()">Unlock 💌</button>
+</div>
+
+<div class="box letter" id="letter">
+  <h2>My Love 🤍🤍🤍</h2>
+
+  <p>
+    Happy 7th monthsary, my dear LoveLove. ILOVEYOUSOMUCH and Gustong kolang sabihin at malaman mo na sobrang Ganda mo love ko, inside and out. Hindi lang ikaw dahil isa din ako I’m lucky to have you in my
+    life, habang buhay akong nagpapasalamat sayo love ko for giving me a chance to be part of it.
+  </p>
+
+  <p>
+    Thank you, love, for all the memories we’ve shared this year. sa mga araw man sa nag iiyakan tayo sorry baby sa mag pagkukulang ko at mga kasalanan ko sayo hindi ko sinasadya lahat ng yun and as long as you giving me a chance ay hindi ako susuko and i will make you feel my love that you deserve in any way i can,
+    in laughter sa mga kakapayan ta and happy moments thankyou baby,for all the fights sabi ko nga it's part of our love , and everything in between. Lahat ng memories nayan at lagi papahalagahan ko dahil napakagandang isipin simula noong nag papasnsin ako at sa kung ano na tayo ngayon.
+  </p>
+
+  <p>
+    At kahit ano man love ko ang mangyari at humadlang saatin, even the ones we overthink na sinabi mo na marami pa tayong pag aawayan, don't you realize na we grow even stronger sa mga away natin dahil na popoint out and mga mali and we express each others emotion so there's nothing to worry about its us vs the problem not me vs you lets choose us always and continuing
+    to grow together love ko.
+  </p>
+
+  <p>
+    ILOVEYOU AND IMISSYOU SO BAD, and I’m thankful for you in every single day.
+  </p>
+
+  <p><strong>Always yours,</strong><br>AYIE 🤍🤍🤍</p>
+</div>
+
+<script>
+  function checkPassword() {
+    const pass = document.getElementById("password").value;
+    if (pass === "052325") {
+      document.getElementById("login").style.display = "none";
+      document.getElementById("letter").style.display = "block";
+    } else {
+      alert("Wrong password 😢 Try again");
+    }
+  }
+</script>
+
+</body>
+</html>
